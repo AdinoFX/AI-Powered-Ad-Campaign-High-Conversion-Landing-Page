@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Your Free Day Pass - WorkConnect Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900">
+
+    <div class="min-h-screen bg-cover bg-center flex items-center justify-center px-4" style="background-image: url('images/background.jpeg');">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+
+        <div class="relative bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-2xl max-w-lg w-full text-center">
+            
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">
+                Claim Your Free One-Day Pass at WorkConnect Hub
+            </h1>
+
+            <p class="text-gray-600 mb-6">
+                Experience a day of uninterrupted power, blazing-fast WiFi, and free coffee in the heart of Yaba.
+            </p>
+
+            <div class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 p-4 rounded-md mb-6">
+                <p>This exclusive offer is limited to the first <strong>100 people</strong>.</p>
+                <p class="font-bold text-lg">🔥 <span id="claimed-spots">20</span> spots have already been claimed!</p>
+            </div>
+
+            <form action="#" class="space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                <input type="email" placeholder="Your Email Address" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+            
+                <div class="bg-red-100 border border-red-300 text-red-800 p-3 rounded-lg my-4">
+                    <p class="font-semibold">Act fast! This offer expires in:</p>
+                    <p id="timer" class="text-2xl font-bold tracking-wider">59:59</p>
+                </div>
+
+                <button type="submit" class="w-full bg-yellow-500 text-gray-900 font-bold py-4 px-10 rounded-lg hover:bg-yellow-400 transition-all duration-300 ease-in-out text-xl transform hover:scale-105">
+                    GET MY FREE PASS
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
